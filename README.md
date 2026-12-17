@@ -18,6 +18,7 @@ Kumpulan proyek dan tugas praktikum Mobile Programming (Flutter) Semester 5.
 | `Modul 10` | Modul 10: Mini Game App | Pembuatan Game App interaktif |
 | `Modul 11` | Modul 11: GetX State Management | Aplikasi Tasbih digital dengan GetX |
 | `Modul 12` | Modul 12: Geolocator & Geocoding | Aplikasi Lokasi Saya menggunakan Geolocator dan Geocoding |
+| `Modul 13` | Modul 13: CRUD Client-Server API | Aplikasi Demo CRUD client-server dengan HTTP & JSONPlaceholder API |
 
 ## Cara Menjalankan Proyek
 1. Buka salah satu folder modul atau sub-proyek di dalamnya.
